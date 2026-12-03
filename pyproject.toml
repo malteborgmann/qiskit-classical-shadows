@@ -8,3 +8,8 @@ dependencies = [
     "qiskit>=2.6.2",
     "qiskit-aer>=0.18.4",
 ]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.6",
+]
